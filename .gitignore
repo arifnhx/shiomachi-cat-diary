@@ -1,0 +1,22 @@
+# Generated episode videos (large media files)
+episodes/
+
+# Studio dependencies, virtualenvs, and build artifacts
+studio/node_modules/
+studio/.venv-acestep/
+studio/dist/
+
+# Studio runtime data, exports, uploads, and thumbnails (may contain local paths or API keys)
+studio/data/
+studio/exports/
+studio/uploads/
+studio/thumbnails/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# OS and logs
+*.log
+.DS_Store
+Thumbs.db
